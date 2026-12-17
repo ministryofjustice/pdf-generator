@@ -1,5 +1,6 @@
 * @ministryofjustice/probation-integration
 build.gradle
+/gradle.properties
 settings.gradle
 .github/actions
 .github/workflows
